@@ -13,11 +13,11 @@ An avowed generalist, and learning to be proud of it.
 ## Latest Notes
 
 <!-- latest-notes:start -->
+- [My 2026 Goals, In Retrospect](https://zacharykai.net/notes/26review) · 31 Dec 2026
 - [Wishing On A Star Gets You Nowhere](https://zacharykai.net/notes/wishing) · 31 Dec 2026
 - [Start An Encyclopedia](https://zacharykai.net/notes/encyclopedia) · 31 Dec 2026
 - [They've Been Gone So Long, I'm Seeing Them Everywhere](https://zacharykai.net/notes/seeingthe1975) · 31 Dec 2026
 - [Dear Old Charlie, Why Did It Take So Long?](https://zacharykai.net/notes/charlieputh) · 31 Dec 2026
-- [100 Things That Made My 2026](https://zacharykai.net/notes/26list) · 30 Dec 2026
 <!-- latest-notes:end -->
 
 ## Find Me
